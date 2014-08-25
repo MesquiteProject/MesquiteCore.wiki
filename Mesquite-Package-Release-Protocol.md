@@ -8,6 +8,8 @@
 * for new modules return current release for getVersionOfFirstRelease; replace constant NEXTRELEASE if that had been used.
 
 ##GitHub
+* copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \;**
+* .zip cleaned directory; also use Guitar to produce .tgz file
 * do formal release
 
 ##Server Files
