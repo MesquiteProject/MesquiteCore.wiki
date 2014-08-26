@@ -5,8 +5,7 @@
 * (major only) examine and possibly resave example files
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
 * search code for Debugg. (should be no instances in release)
-* (major only) test under Windows, Linux, OSX 10.4
-* (no longer needed?) check that no class files are old (this is symptom of remnants or something not getting compiled); may not be needed with new system
+* (major only) test under Windows, Linux, OSX 
 * for new modules return current release for getVersionOfFirstRelease; replace constant NEXTRELEASE if that had been used.
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
@@ -25,5 +24,7 @@
 
 ##Server files
 * (major only) add new mesquiteFeedbackXXX.py and adjust accordingly, move to server, and set EXECUTABLE bits
+* add items to update.xml (or notices.xml) as needed
 * change update.xml URL in Installer and Defaults to real ones if needed
+
 
