@@ -19,10 +19,14 @@
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
 
+###Release packages
+* MacOSX: copy Mesquite_Folder into a new folder (E.g., Mesquite 3.0), and use Disk Utility to create a disk image from that new folder
+* Linux: copy Mesquite_Folder, and strip out hidden files using
+
 ###GitHub
 * do all needed pull requests
 * do formal release in repository
-** create
+
 
 ###Wiki
 * update download page links to correct Github release
