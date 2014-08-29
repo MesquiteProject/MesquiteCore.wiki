@@ -18,6 +18,7 @@
 ###Code & Workspace
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
+* change update.xml URL in Installer and Defaults to real ones if needed
 * edit as needed update.xml, install.xml, and update.xml files
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
@@ -76,6 +77,32 @@
 * convert wiki to PDF and upload to mesquiteproject.org
 
 ###Server files
-* (major only) add new mesquiteFeedbackXXX.py and adjust accordingly, move to server, and set EXECUTABLE bits
-* add items to update.xml (or notices.xml) as needed
-* change update.xml URL in Installer and Defaults to real ones if needed
+* adjust mesquiteFeedback.py if needed
+* upload update.xml, install.xml, etc., as needed
+* Files on server Mesquiteproject.org are
+	* /Library/WebServer/Mesquite/
+		* mesquite
+			* addenda (ad hoc, not much used)
+			* BeanTree (archival)
+			* development (archival)
+			* images (just in case)
+			* notice
+				* notices.xml  (the main NOTICES file!)
+			* pairwise (archival)
+			* salticidae (archival)
+			* updates
+				* updates.xml (the main UPDATES file!)
+			* error.html (file not found, indicates documentation now on wikispaces)
+			* index.html (indicates documentation now on wikispaces)
+			* mesquite.html = index.html
+		* Mesquite_Folder
+			* docs
+				* mesquite
+					* manual.html (indicates documentation now on wikispaces)
+		* mesquite 0.98 (archival)
+		* etc.
+		* mesquite 2.75 (archival)
+		* midford
+		* packages (the main additional PACKAGES directory)
+		* pdap_mesquite
+	* /Library/WebServer/mesquite_logs (contains logs of phoning home & error reports)
