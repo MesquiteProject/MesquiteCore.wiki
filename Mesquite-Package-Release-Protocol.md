@@ -18,4 +18,4 @@
 ##Wiki
 * update version numbers and dates
 * update citation page
-* update links on download page
+* update links on download page (if needed)
