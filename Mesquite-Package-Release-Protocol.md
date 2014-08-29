@@ -14,6 +14,7 @@
 
 ##Server Files
 * update notices.xml and install.xml on server
+* if needed, update manual pages in mesquiteproject.org/packages/
 
 ##Wiki
 * update version numbers and dates
