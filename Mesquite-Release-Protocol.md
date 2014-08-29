@@ -21,7 +21,8 @@
 
 ###Release packages
 * MacOSX: copy Mesquite_Folder into a new folder (E.g., Mesquite 3.0), and use Disk Utility to create a disk image from that new folder
-* Linux: copy Mesquite_Folder, and strip out hidden files using
+* Linux: copy Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file
+* Windows: copy Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then zip directory
 
 ###GitHub
 * do all needed pull requests
@@ -39,6 +40,4 @@
 * (major only) add new mesquiteFeedbackXXX.py and adjust accordingly, move to server, and set EXECUTABLE bits
 * add items to update.xml (or notices.xml) as needed
 * change update.xml URL in Installer and Defaults to real ones if needed
-
-
 
