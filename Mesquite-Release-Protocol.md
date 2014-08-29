@@ -106,3 +106,8 @@
 		* packages (the main additional PACKAGES directory)
 		* pdap_mesquite
 	* /Library/WebServer/mesquite_logs (contains logs of phoning home & error reports)
+* Redirects on mesquiteproject.org are:
+	* mesquite/index.html to http://mesquiteproject.wikispaces.com
+	* mesquite/mesquite.html to http://mesquiteproject.wikispaces.com
+	* mesquite/Mesquite_Folder/docs/mesquite/manual.html to http://mesquiteproject.wikispaces.com
+	* mesquite/download/index.html to http://mesquiteproject.wikispaces.com/Installation
