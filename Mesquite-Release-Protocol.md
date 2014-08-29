@@ -11,7 +11,7 @@
 * (major only) headless recompile
 
 ###Wiki
-* update module list in wiki.  You can output a list of all modules installed using items in the Help menu.  Paste into a Textwrangler file; sort and do same for previous version.  Do a file comparison to discover new modules.  If any add them to the module list  in the manual.  (You can also build module list from scratch by searching and replacing & for &amp; then \t for &#8212; then <li> into the list and pasting into the source view of the module list html page.) You may find it useful to output class file names of modules instead (in case names have changed); send command dumpAllModuleClasses to Mesquite
+* update module list in wiki.  You can output a list of all modules installed using items in the Help menu.  Paste into a Textwrangler file; sort and do same for previous version.  Do a file comparison to discover new modules.  If any add them to the module list  in the manual.  (You can also build module list from scratch by searching and replacing & for &amp; then \t for &#8212; then &lt;li&gt; into the list and pasting into the source view of the module list html page.) You may find it useful to output class file names of modules instead (in case names have changed); send command dumpAllModuleClasses to Mesquite
 
 
 ##Release process
@@ -102,7 +102,6 @@
 		* mesquite 0.98 (archival)
 		* etc.
 		* mesquite 2.75 (archival)
-		* midford
 		* packages (the main additional PACKAGES directory)
 		* pdap_mesquite
 	* /Library/WebServer/mesquite_logs (contains logs of phoning home & error reports)
