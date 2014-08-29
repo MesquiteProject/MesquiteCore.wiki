@@ -15,14 +15,53 @@
 
 
 ##Release process
-###Code
+###Code & Workspace
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
+* edit as needed update.xml, install.xml, and update.xml files
+* save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
 ###Release packages
-* MacOSX: copy Mesquite_Folder into a new folder (E.g., Mesquite 3.0), and use Disk Utility to create a disk image from that new folder
-* Linux: copy Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file
-* Windows: copy Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then zip directory
+* (Possibly needed only for 3.0 release, see following note about OS-specific base folders) Prepare a universal base Mesquite_Folder containing the following.  The jars folder is expanded to show you what should be in there.  Make sure Mesquite_Folder doesn't contain classpaths.xml.  
+	* com
+	* corejava
+	* documentation.html
+	* edu
+	* examples
+	* images
+	* jars
+		* commons-codec-1.3.jar
+		* commons-httpclient-3.1.jar
+		* commons-lang-2.3.jar
+		* commons-logging-1.1.1.jar
+		* dom4j-1.6.1.jar
+		* iText.jar
+		* Jama-1.0.1.zip
+		* JSci.zip
+		* pal.zip
+	* lesser.txt
+	* lib
+	* mesquite
+	* org
+	* startingMesquiteAndMemoryAllocation.txt
+* (Possibly needed only for 3.0, with subsequent changes being simply copied to each OS-specific base folder).  Prepare the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows.  The OS X-specific base Mesquite_Folder should be within an enclosing folder whose name reflects the current version (e.g. Mesquite 3/Mesquite_Folder).  Into each, place the executables for the OS.  These are:
+	* For OS X:
+		* Mesquite [1GB].app
+		* Mesquite [2GB].app
+		* Mesquite [500MB].app
+		* Mesquite_Start_Script.command
+	* For Windows:
+		* Mesquite [1GB].exe
+		* Mesquite [2GB].exe
+		* Mesquite [500MB].exe
+		* Mesquite_Start_Script.bat
+	* For Linux:
+		* mesquite.sh
+* For each release, copy the new versions of the changed folders (at least mesquite/ , perhaps also images). into each of the three OS-specific base Mesquite_Folders.  By doing this, you need have made the OS-specific base Mesquite_Folders only once, and can simply update them with each new release.
+* Make the downloaded bundles for each OS:
+	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder
+	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file from Mesquite_Folder
+	* Windows: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then zip directory
 
 ###GitHub
 * do all needed pull requests
@@ -40,4 +79,3 @@
 * (major only) add new mesquiteFeedbackXXX.py and adjust accordingly, move to server, and set EXECUTABLE bits
 * add items to update.xml (or notices.xml) as needed
 * change update.xml URL in Installer and Defaults to real ones if needed
-
