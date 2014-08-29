@@ -22,6 +22,7 @@
 ###GitHub
 * do all needed pull requests
 * do formal release in repository
+** create
 
 ###Wiki
 * update download page links to correct Github release
