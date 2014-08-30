@@ -10,20 +10,20 @@
 * for new modules return current release for getVersionOfFirstRelease; replace constant NEXTRELEASE if that had been used.
 * (major only) headless recompile
 
-###Wiki
+###Documentation (Wiki)
+* update version number & date if needed, including home page, Release Dates, Citations
 * update module list in wiki.  You can output a list of all modules installed using items in the Help menu.  Paste into a Textwrangler file; sort and do same for previous version.  Do a file comparison to discover new modules.  If any add them to the module list  in the manual.  (You can also build module list from scratch by searching and replacing & for &amp; then \t for &#8212; then &lt;li&gt; into the list and pasting into the source view of the module list html page.) You may find it useful to output class file names of modules instead (in case names have changed); send command dumpAllModuleClasses to Mesquite
-
 
 ##Release process
 ###Code & Workspace
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
 * change update.xml URL in Installer and Defaults to real ones if needed
-* edit as needed update.xml, install.xml, and update.xml files
+* edit as needed update.xml, install.xml, and notices.xml files
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
 ###Release packages
-* (Possibly needed only for 3.0 release, see following note about OS-specific base folders) Prepare a universal base Mesquite_Folder containing the following.  The jars folder is expanded to show you what should be in there.  Make sure Mesquite_Folder doesn't contain classpaths.xml.  
+* (Possibly needed only once, for 3.0 release, see following note about OS-specific base folders) Prepare a universal base Mesquite_Folder containing the following.  The jars folder is expanded to show you what should be in there.  Make sure Mesquite_Folder doesn't contain classpaths.xml.  
 	* com
 	* corejava
 	* documentation.html
@@ -45,7 +45,7 @@
 	* mesquite
 	* org
 	* startingMesquiteAndMemoryAllocation.txt
-* (Possibly needed only for 3.0, with subsequent changes being simply copied to each OS-specific base folder).  Prepare the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows.  The OS X-specific base Mesquite_Folder should be within an enclosing folder whose name reflects the current version (e.g. Mesquite 3/Mesquite_Folder).  Into each, place the executables for the OS.  These are:
+* (Possibly needed only once, for 3.0, with subsequent changes being simply copied to each OS-specific base folder).  Prepare the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows.  The OS X-specific base Mesquite_Folder should be within an enclosing folder whose name reflects the current version (e.g. Mesquite 3/Mesquite_Folder).  Into each, place the executables for the OS.  These are:
 	* For OS X:
 		* Mesquite [1GB].app
 		* Mesquite [2GB].app
@@ -58,7 +58,7 @@
 		* Mesquite_Start_Script.bat
 	* For Linux:
 		* mesquite.sh
-* For each release, copy the new versions of the changed folders (at least mesquite/ , perhaps also images). into each of the three OS-specific base Mesquite_Folders.  By doing this, you need have made the OS-specific base Mesquite_Folders only once, and can simply update them with each new release.
+* For each release, copy the new versions of the changed folders (at least mesquite/ , perhaps also images, jars). into each of the three OS-specific base Mesquite_Folders.  By doing this, you need have made the OS-specific base Mesquite_Folders only once, and can simply update them with each new release.
 * Make the downloaded bundles for each OS:
 	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder
 	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file from Mesquite_Folder
@@ -77,9 +77,9 @@
 * convert wiki to PDF and upload to mesquiteproject.org
 
 ###Server files
-* adjust mesquiteFeedback.py if needed
-* upload update.xml, install.xml, etc., as needed
-* Files on server Mesquiteproject.org are
+* last minute:  upload update.xml, install.xml, etc., as needed
+* adjust python files (e.g. mesquiteFeedback.py) if needed
+* (one-time setup)  Files on server Mesquiteproject.org are
 	* /Library/WebServer/Mesquite/
 		* mesquite
 			* addenda (ad hoc, not much used)
