@@ -11,7 +11,6 @@
 * (major only) headless recompile
 
 ###Documentation (Wiki)
-* update version number & date if needed, including home page, Release Dates, Citations
 * update module list in wiki.  You can output a list of all modules installed using items in the Help menu.  Paste into a Textwrangler file; sort and do same for previous version.  Do a file comparison to discover new modules.  If any add them to the module list  in the manual.  (You can also build module list from scratch by searching and replacing & for &amp; then \t for &#8212; then &lt;li&gt; into the list and pasting into the source view of the module list html page.) You may find it useful to output class file names of modules instead (in case names have changed); send command dumpAllModuleClasses to Mesquite
 
 ##Release process
@@ -69,7 +68,7 @@
 * do formal release in repository
 
 
-###Wiki
+###Documentation (Wiki)
 * update download page links to correct Github release
 * update Release Dates page
 * update Citing Mesquite page
