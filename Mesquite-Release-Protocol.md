@@ -77,6 +77,7 @@
 
 ###Server files
 * last minute:  upload update.xml, install.xml, etc., as needed
+* change log file names to nameDATE.log so that new ones will initiate from point of release
 * adjust python files (e.g. mesquiteFeedback.py) if needed
 * (one-time setup)  Files on server Mesquiteproject.org are
 	* /Library/WebServer/Mesquite/
