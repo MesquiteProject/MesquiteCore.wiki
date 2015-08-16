@@ -69,7 +69,6 @@
 
 
 ###Documentation (Wiki)
-* update download page links to correct Github release
 * update Release Dates page
 * update Citing Mesquite page
 * update version number on home page
