@@ -5,7 +5,7 @@
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
 * search code for Debugg. (should be no instances in release)
 * (no longer needed?) check that no class files are old (this is symptom of remnants or something not getting compiled); may not be needed with new system
-* for new modules return current release for getVersionOfFirstRelease; replace constant NEXTRELEASE if that had been used.
+* for new modules modify getVersionOfFirstRelease, returning negative integer value of package version; replace constant NEXTRELEASE if that had been used.
 
 ##GitHub
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \;**
@@ -14,7 +14,7 @@
 
 ##Server Files
 * update notices.xml and install.xml on server
-* if needed, update manual pages in mesquiteproject.org/packages/
+* if needed, update manual pages in mesquiteproject.org/packages/ or elsewhere
 
 ##Wiki
 * update version numbers and dates
