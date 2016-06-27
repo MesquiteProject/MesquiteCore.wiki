@@ -10,8 +10,6 @@
 * for new modules return current release for getVersionOfFirstRelease; replace constant NEXTRELEASE if that had been used.
 * (major only) headless recompile
 
-###Documentation (Wiki)
-* update module list in wiki (https://mesquiteproject.wikispaces.com/Module+Index).  You can output a list of all modules installed using items in the Help menu.  Paste into a Textwrangler file; sort and do same for previous version.  Do a file comparison to discover new modules.  If any add them to the module list  in the manual.  (You can also build module list from scratch by searching and replacing & for &amp; then \t for &#8212; then &lt;li&gt; into the list and pasting into the source view of the module list html page.) You may find it useful to output class file names of modules instead (in case names have changed); send command dumpAllModuleClasses to Mesquite
 
 ##Release process
 ###Code & Workspace
