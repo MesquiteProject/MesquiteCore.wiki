@@ -28,7 +28,7 @@
 	* examples
 	* images
 	* jars
-		* commons-codec-1.3.jar
+		* commons-codec-1.6.jar
 		* commons-httpclient-3.1.jar
 		* commons-lang-2.3.jar
 		* commons-logging-1.1.1.jar
