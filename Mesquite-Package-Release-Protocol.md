@@ -8,6 +8,7 @@
 * for new modules modify getVersionOfFirstRelease, returning negative integer value of package version; replace constant NEXTRELEASE if that had been used.
 
 ##GitHub
+* if the development fork is not the main repository, then go to the main repository and create a pull request (it should have the main repository as the base fork)
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \;**
 * .zip cleaned directory; also use Guitar to produce .tgz file
 * do formal release
