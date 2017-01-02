@@ -34,7 +34,7 @@
 		* commons-logging-1.1.1.jar
 		* dom4j-1.6.1.jar
 		* gson-2.6.2.jar
-                * httpclient-4.3.6.jar
+		* httpclient-4.3.6.jar
 		* iText.jar
 		* Jama-1.0.1.zip
 		* JSci.zip
