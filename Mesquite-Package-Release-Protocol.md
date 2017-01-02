@@ -14,11 +14,11 @@
 * also use Guitar to produce .tgz file
 * do formal release
 
-##Server Files
-* update notices.xml and install.xml on server
-* if needed, update manual pages in mesquiteproject.org/packages/ or elsewhere
-
 ##Wiki or Manual
 * update version numbers and dates
 * update citation page
 * update links on download page (if needed)
+
+##Server Files
+* update notices.xml and install.xml on server
+* if needed, update manual pages in mesquiteproject.org/packages/ or elsewhere
