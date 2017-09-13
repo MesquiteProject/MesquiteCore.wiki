@@ -3,7 +3,7 @@
 ##Lead up to release
 ###Code
 * add new features/bug fixes to History of New Features page (check Help>List of new modules)
-* (major only) examine and possibly resave example files
+* test and possibly resave example files
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
 * search code for Debugg. (should be no instances in release)
 * (major only) test under Windows, Linux, OSX 
@@ -19,52 +19,16 @@
 * edit as needed update.xml, install.xml, and notices.xml files
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
-###Release packages
-* (Possibly needed only once, for 3.0 release, see following note about OS-specific base folders) Prepare a universal base Mesquite_Folder containing the following.  The jars folder is expanded to show you what should be in there.  Make sure Mesquite_Folder doesn't contain classpaths.xml.  
-	* com
-	* corejava
-	* documentation.html
-	* edu
-	* examples
-	* images
-	* jars
-		* commons-codec-1.6.jar
-		* commons-httpclient-3.1.jar
-		* commons-lang-2.3.jar
-		* commons-logging-1.1.1.jar
-		* dom4j-1.6.1.jar
-		* gson-2.6.2.jar
-		* httpclient-4.3.6.jar
-		* iText.jar
-		* Jama-1.0.1.zip
-		* JSci.zip
-		* pal.zip
-	* lesser.txt
-	* lib
-	* mesquite
-	* org
-	* startingMesquiteAndMemoryAllocation.txt
-* (Possibly needed only once, for 3.0, with subsequent changes being simply copied to each OS-specific base folder).  Prepare the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows.  The OS X-specific base Mesquite_Folder should be within an enclosing folder whose name reflects the current version (e.g. Mesquite 3/Mesquite_Folder).  Into each, place the executables for the OS.  These are:
-	* For OS X:
-		* Mesquite [1GB].app
-		* Mesquite [2GB].app
-		* Mesquite [500MB].app
-		* Mesquite_Start_Script.command
-	* For Windows:
-		* Mesquite [1GB].exe
-		* Mesquite [2GB].exe
-		* Mesquite [500MB].exe
-		* Mesquite_Start_Script.bat
-	* For Linux:
-		* mesquite.sh
-* For each release, copy the new versions of the changed folders (at least mesquite/ , perhaps also images, jars). into each of the three OS-specific base Mesquite_Folders.  By doing this, you need have made the OS-specific base Mesquite_Folders only once, and can simply update them with each new release.
+###Package release bundles for macOS, Windows, Linux
+* Make sure jars folder is complete
+* Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ , perhaps also images, jars).
 * Make the downloaded bundles for each OS:
-	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder
+	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder. HOWEVER you also need to sign the dmgs that are made using codesign --force --sign "Developer ID Application: Username of Developer" <pathToDMG>
 	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file from Mesquite_Folder
 	* Windows: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then zip directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.
 
 ###GitHub
-* do all needed pull requests
+* do all needed pull requests.  Do this after everything, including notices.xml, is updated.
 * do formal release in repository
 
 
@@ -75,7 +39,6 @@
 * convert wiki to PDF and upload to mesquiteproject.org
 
 ###Server files
-* last minute:  upload update.xml, install.xml, etc., as needed
 * change log file names to nameDATE.log so that new ones will initiate from point of release
 * adjust python files (e.g. mesquiteFeedback.py) if needed
 * (one-time setup)  Files on server Mesquiteproject.org are
