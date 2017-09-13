@@ -29,7 +29,7 @@
 
 ###GitHub
 * do all needed pull requests.  Do this after everything, including notices.xml, is updated.
-* do formal release in repository
+* do formal release in repository.  Upload dmg, zip, tgz files.
 
 
 ###Documentation (Wiki)
