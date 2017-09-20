@@ -1,7 +1,7 @@
 # Mesquite Package Release Protocol
 
 ##Code
-* set build number, version number, release dates, prerelease flag in aPackageIntro subclass
+* set build number, version number, release dates, prerelease flag in aPackageIntro subclass. Also change values in the two getMinimumMesquiteVersionRequired methods.
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
 * search code for Debugg. (should be no instances in release)
 * (no longer needed?) check that no class files are old (this is symptom of remnants or something not getting compiled); may not be needed with new system
