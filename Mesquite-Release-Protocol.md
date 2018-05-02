@@ -21,7 +21,7 @@
 
 ###Package release bundles for macOS, Windows, Linux
 * Make sure jars folder is complete
-* Make sure docs folder is in mesquite
+* Make sure docs folder is in Mesquite_Folder
 * Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ , perhaps also images, jars).
 * Make the downloaded bundles for each OS:
 	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder. HOWEVER you also need to sign the dmgs that are made using **codesign --force --sign "Developer ID Application: Username of Developer" pathToDMG**
