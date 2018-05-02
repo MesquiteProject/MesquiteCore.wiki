@@ -7,6 +7,8 @@
 * (no longer needed?) check that no class files are old (this is symptom of remnants or something not getting compiled); may not be needed with new system
 * for new modules modify getVersionOfFirstRelease, returning negative integer value of package version; replace constant NEXTRELEASE if that had been used.
 
+* Make sure docs folder is in package folder
+
 ##GitHub
 * if the development fork is not the main repository, then go to the main repository and create a pull request (it should have the main repository as the base fork)
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \\\;**
