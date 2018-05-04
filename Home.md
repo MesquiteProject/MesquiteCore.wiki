@@ -1,6 +1,6 @@
 ## MesquiteCore Wiki
 
-Details about Mesquite can be found at the [https://www.mesquiteproject.org](https://www.mesquiteproject.org)
+Details about Mesquite can be found at the [http://www.mesquiteproject.org](http://www.mesquiteproject.org)
 
 [Mesquite Release Protocol](https://github.com/MesquiteProject/MesquiteCore/wiki/Mesquite-Release-Protocol)
 
