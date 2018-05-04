@@ -1,7 +1,7 @@
 # Mesquite Release Protocol
 
-##Lead up to release
-###Code
+## Lead up to release
+### Code
 * add new features/bug fixes to History of New Features page (check Help>List of new modules)
 * test and possibly resave example files
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
@@ -11,8 +11,8 @@
 * (major only) headless recompile
 
 
-##Release process
-###Code & Workspace
+## Release process
+### Code & Workspace
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
 * change update.xml URL in Installer and Defaults to real ones if needed
