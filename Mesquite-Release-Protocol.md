@@ -2,7 +2,8 @@
 
 ## Lead up to release
 ### Code
-* add new features/bug fixes to History of New Features page (check Help>List of new modules)
+* look at log of reported errors for common crashes/etc.
+* bring up to date new features/bug fixes on New Features Github wiki page (check Help>List of new modules)
 * test and possibly resave example files
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
 * search code for Debugg. (should be no instances in release)
@@ -10,18 +11,22 @@
 * for new modules return current release for getVersionOfFirstRelease; replace constant NEXTRELEASE if that had been used.
 * (major only) headless recompile
 
-
 ## Release process
+### Documentation (manual)
+* update Release Dates page
+* update Citing Mesquite page
+* update version number on home page
 ### Code & Workspace
+* transfer list of new features and bugs from Github wiki to History of New Features page
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
 * change update.xml URL in Installer and Defaults to real ones if needed
-* edit as needed update.xml, install.xml, and notices.xml files
+* edit as needed update.xml, install.xml, and notices.xml files.
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
 ### Package release bundles for macOS, Windows, Linux
 * Make sure jars folder is complete
-* Make sure docs folder is in Mesquite_Folder
+* Move latest docs folder into Mesquite_Folder. Delete index.html therein.
 * Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ , perhaps also images, jars).
 * Make the downloaded bundles for each OS:
 	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder. HOWEVER you also need to sign the dmgs that are made using **codesign --force --sign "Developer ID Application: Username of Developer" pathToDMG**
@@ -31,13 +36,8 @@
 ### GitHub
 * do all needed pull requests.  To merge development branch, to there in Github, and do a pull request with base: master and compare: development.  Do this after everything, including notices.xml, is updated.
 * do formal release in repository.  Upload dmg, zip, tgz files.
+* Copy update.xml, install.xml, and notices.xml files to UBC server and to old Github location for older versions to find.
 
-
-### Documentation (Wiki)
-* update Release Dates page
-* update Citing Mesquite page
-* update version number on home page
-* convert wiki to PDF and upload to mesquiteproject.org
 
 ### Server files
 * change log file names to nameDATE.log so that new ones will initiate from point of release
