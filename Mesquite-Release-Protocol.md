@@ -26,8 +26,8 @@
 
 ### Package release bundles for macOS, Windows, Linux
 * Make sure jars folder is complete
-* Move latest docs folder into Mesquite_Folder. Delete index.html therein.
-* Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ , perhaps also images, jars).
+* Move latest docs folder into Mesquite_Folder. Delete index.html and noticesAndUpdates therein.
+* Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ and docs/, perhaps also images, jars, examples).
 * Make the downloaded bundles for each OS:
 	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder. HOWEVER you also need to sign the dmgs that are made using **codesign --force --sign "Developer ID Application: Username of Developer" pathToDMG**
 	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file from Mesquite_Folder
