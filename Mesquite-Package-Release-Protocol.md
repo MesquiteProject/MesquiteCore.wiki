@@ -1,6 +1,6 @@
 # Mesquite Package Release Protocol
 
-##Code
+## Code
 * set build number, version number, release dates, prerelease flag in aPackageIntro subclass. Also change values in the two getMinimumMesquiteVersionRequired methods.
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
 * search code for Debugg. (should be no instances in release)
@@ -9,18 +9,18 @@
 
 * Make sure docs folder is in package folder
 
-##GitHub
+## GitHub
 * if the development fork is not the main repository, then go to the main repository and create a pull request (it should have the main repository as the base fork)
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \\\;**
 * .zip cleaned directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.
 * also use Guitar to produce .tgz file
 * do formal release
 
-##Wiki or Manual
+## Wiki or Manual
 * update version numbers and dates
 * update citation page
 * update links on download page (if needed)
 
-##Server Files
+## Server Files
 * update notices.xml and install.xml on server
 * if needed, update manual pages in mesquiteproject.org/packages/ or elsewhere
