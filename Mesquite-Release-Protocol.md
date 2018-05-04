@@ -38,6 +38,10 @@
 * do formal release in repository.  Upload dmg, zip, tgz files.
 * Copy update.xml, install.xml, and notices.xml files to UBC server and to old Github location for older versions to find.
 
+### Publicity
+* Users get notified via notices.xml
+* Tweet that there's a new version
+* Post on MesquiteProject Facebook page
 
 ### Server files
 * change log file names to nameDATE.log so that new ones will initiate from point of release
@@ -69,7 +73,7 @@
 		* pdap_mesquite
 	* /Library/WebServer/mesquite_logs (contains logs of phoning home & error reports)
 * Redirects on mesquiteproject.org are:
-	* mesquite/index.html to http://mesquiteproject.wikispaces.com
-	* mesquite/mesquite.html to http://mesquiteproject.wikispaces.com
-	* mesquite/Mesquite_Folder/docs/mesquite/manual.html to http://mesquiteproject.wikispaces.com
-	* mesquite/download/index.html to http://mesquiteproject.wikispaces.com/Installation
+	* mesquite/index.html to http://www.mesquiteproject.org
+	* mesquite/mesquite.html to http://www.mesquiteproject.org
+	* mesquite/Mesquite_Folder/docs/mesquite/manual.html to http://www.mesquiteproject.org
+	* mesquite/download/index.html to http://www.mesquiteproject.org/Installation.html
