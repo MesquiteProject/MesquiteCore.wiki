@@ -19,7 +19,7 @@
 * edit as needed update.xml, install.xml, and notices.xml files
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
-###Package release bundles for macOS, Windows, Linux
+### Package release bundles for macOS, Windows, Linux
 * Make sure jars folder is complete
 * Make sure docs folder is in Mesquite_Folder
 * Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ , perhaps also images, jars).
@@ -28,18 +28,18 @@
 	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then use GuiTAR or other program to create .tgz file from Mesquite_Folder
 	* Windows: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then zip directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.
 
-###GitHub
+### GitHub
 * do all needed pull requests.  To merge development branch, to there in Github, and do a pull request with base: master and compare: development.  Do this after everything, including notices.xml, is updated.
 * do formal release in repository.  Upload dmg, zip, tgz files.
 
 
-###Documentation (Wiki)
+### Documentation (Wiki)
 * update Release Dates page
 * update Citing Mesquite page
 * update version number on home page
 * convert wiki to PDF and upload to mesquiteproject.org
 
-###Server files
+### Server files
 * change log file names to nameDATE.log so that new ones will initiate from point of release
 * adjust python files (e.g. mesquiteFeedback.py) if needed
 * (one-time setup)  Files on server Mesquiteproject.org are
