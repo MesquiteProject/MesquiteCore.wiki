@@ -4,4 +4,5 @@ Listed here are new features and bug fixes that have are in the current developm
 * None yet
 
 ## Bug Fixes and Workarounds
-* None yet
+* Dropping FASTA and other files on a matrix always led to adjusting the imported sequences relative to a reference, even if that option was not chosen. Fixed in build 906.
+* The dialog box for choosing colors was often not responsive. Fixed in build 906.
