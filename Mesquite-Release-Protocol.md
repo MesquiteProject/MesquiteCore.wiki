@@ -16,6 +16,9 @@
 * update Release Dates page
 * update Citing Mesquite page
 * update version number on home page
+* update History of New Features page
+* make sure changes are pushed to development branch on GitHub
+
 ### Code & Workspace
 * transfer list of new features and bugs from Github wiki to History of New Features page
 * set build numbers and version numbers in MesquiteModule.java
