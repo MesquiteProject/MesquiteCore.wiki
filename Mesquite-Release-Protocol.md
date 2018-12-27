@@ -25,6 +25,7 @@
 * set release dates, version, version numbers, prerelease in Mesquite.java
 * change update.xml URL in Installer and Defaults to real ones if needed
 * edit as needed update.xml, install.xml, and notices.xml files. These will be in the docs folder in MesquiteCore.
+* push changes to Github
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
 ### Package release bundles for macOS, Windows, Linux
@@ -37,7 +38,7 @@
 	* Windows: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \;**   Then zip directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.
 
 ### GitHub
-* do all needed pull requests.  To merge development branch, to there in Github, and do a pull request with base: master and compare: development.  Do this after everything, including notices.xml, is updated.
+* do all needed pull requests.  To merge development branch into the master branch in Github, do a pull request with base: master and compare: development.  Do this after everything, including notices.xml, is updated.
 * do formal release in repository.  Upload dmg, zip, tgz files.
 * Copy update.xml, install.xml, and notices.xml files to UBC server and to old Github location for older versions to find.
 
