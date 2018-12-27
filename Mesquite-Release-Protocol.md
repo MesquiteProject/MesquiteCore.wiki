@@ -24,7 +24,7 @@
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
 * change update.xml URL in Installer and Defaults to real ones if needed
-* edit as needed update.xml, install.xml, and notices.xml files.
+* edit as needed update.xml, install.xml, and notices.xml files. These will be in the docs folder in MesquiteCore.
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 
 ### Package release bundles for macOS, Windows, Linux
