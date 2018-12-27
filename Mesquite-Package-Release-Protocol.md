@@ -1,5 +1,13 @@
 # Mesquite Package Release Protocol
 
+## Wiki or Manual
+* update version numbers and dates
+* update citation page
+* update links on download page (if needed)
+
+## update files
+* update notices.xml and install.xml if in docs folder
+
 ## Code
 * set build number, version number, release dates, prerelease flag in aPackageIntro subclass. Also change values in the two getMinimumMesquiteVersionRequired methods.
 * check prerelease modules (use Help>List of prerelease modules): check code and switch those deemed safe to isPrerelease = false;
@@ -16,11 +24,6 @@
 * also use Guitar to produce .tgz file
 * do formal release
 
-## Wiki or Manual
-* update version numbers and dates
-* update citation page
-* update links on download page (if needed)
-
 ## Server Files
-* update notices.xml and install.xml on server
+* update notices.xml and install.xml if on separate server
 * if needed, update manual pages in mesquiteproject.org/packages/ or elsewhere
