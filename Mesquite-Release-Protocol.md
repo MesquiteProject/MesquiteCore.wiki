@@ -14,7 +14,7 @@
 ## Release process
 ### Documentation (manual)
 * update Release Dates page
-* update Citing Mesquite page
+* update How To Cite Mesquite page
 * update version number on home page
 * update History of New Features page
 * make sure changes are pushed to development branch on GitHub
