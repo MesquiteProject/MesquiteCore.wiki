@@ -15,7 +15,7 @@
 ### Documentation (manual)
 * update Release Dates page
 * update How To Cite Mesquite page
-* update version number on home page
+* update version number on home pages (index.html and home.html)
 * update History of New Features page
 * make sure changes are pushed to development branch on GitHub
 
