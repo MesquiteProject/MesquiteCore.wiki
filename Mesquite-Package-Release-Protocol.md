@@ -14,7 +14,7 @@
 * search code for Debugg. (should be no instances in release)
 * (no longer needed?) check that no class files are old (this is symptom of remnants or something not getting compiled); may not be needed with new system
 * for new modules modify getVersionOfFirstRelease, returning negative integer value of package version; replace constant NEXTRELEASE if that had been used.
-
+* make sure updates.xml, notices.xml, install.xml are updated.  For download URL, make sure that the tag and file name are correct (the URL should end in /[tag]/[zip file name]
 * Make sure docs folder is in package folder
 
 ## GitHub
