@@ -23,8 +23,8 @@
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \\\;**
 * .zip cleaned directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.  (If you use YemuZip, as to save the zip file with the "PC" option.)
 * also use Guitar to produce .tgz file
-* do formal release
+* do formal release.  Use the form "v3.01" for the tag (and make sure this matches the tag embedded in the download URL in the installing and updating XML files). 
 
 ## Server Files
-* update notices.xml and install.xml if on separate server
+* update notices.xml and install.xml if they are housed on a server other than GitHub
 * if needed, update manual pages in mesquiteproject.org/packages/ or elsewhere
