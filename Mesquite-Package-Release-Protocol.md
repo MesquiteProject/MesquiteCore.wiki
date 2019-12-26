@@ -1,7 +1,7 @@
 # Mesquite Package Release Protocol
 
 ## Wiki or Manual
-* update version numbers and dates
+* update version numbers and dates. (Current Version, template, required version of Mesquite, etc.)
 * update citation page
 * update links on download page (if needed)
 
