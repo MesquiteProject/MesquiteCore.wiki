@@ -6,7 +6,7 @@
 * update links on download page (if needed)
 
 ## update files
-* update notices.xml and install.xml if in docs folder
+* update notices.xml and install.xml if in **docs** folder
 
 ## Code
 * set build number, version number, release dates, prerelease flag in aPackageIntro subclass. Also change values in the two getMinimumMesquiteVersionRequired methods.
