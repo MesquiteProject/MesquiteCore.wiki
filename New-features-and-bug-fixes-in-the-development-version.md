@@ -4,4 +4,4 @@ Listed here are new features and bug fixes that have are in the current developm
 * None yet
 
 ## Bug Fixes and Workarounds
-* None yet
+* Significantly decrease length of time to delete multiple characters in a matrix
