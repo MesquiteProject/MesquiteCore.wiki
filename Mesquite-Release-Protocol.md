@@ -23,7 +23,7 @@
 * transfer list of new features and bugs from Github wiki to History of New Features page
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
-* set release year in copyright string in AboutPanel and logInitString of Mesquite.java
+* set release year in copyright string in AboutPanel and logInitString of Mesquite.java (search for previous year released)
 * change update.xml URL in Installer and Defaults to real ones if needed
 * edit as needed update.xml, install.xml, and notices.xml files. These will be in the docs folder in MesquiteCore.
 * push changes to Github
