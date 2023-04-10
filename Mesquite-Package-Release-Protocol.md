@@ -1,9 +1,10 @@
 # Mesquite Package Release Protocol
 
 ## Wiki or Manual
-* update version numbers and dates. (Current Version, template, required version of Mesquite, etc.)
+* update version numbers and dates, including on banner and on home page. (Current Version, template, required version of Mesquite, etc.)
 * update citation page
 * update links on download page (if needed)
+* update page showing release dates (if needed)
 
 ## update files
 * update notices.xml and install.xml if in **docs** folder
