@@ -24,9 +24,9 @@
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \\\;**
 * .zip cleaned directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.  (If you use YemuZip, as to save the zip file with the "PC" option.)
 * also tar produce .tgz file, e.g.:
-> tar -czf zephyr.3.30.tgz zephyr
-> tar -czf chromaseq.1.60.tgz chromaseq
-> tar -czf cartographer.1.60.tgz cartographer
+> * tar -czf zephyr.3.30.tgz zephyr
+> * tar -czf chromaseq.1.60.tgz chromaseq
+> * tar -czf cartographer.1.60.tgz cartographer
 * do formal release.  Use the form "v3.01" for the tag (and make sure this matches the tag embedded in the download URL in the installing and updating XML files). 
 
 ## Server Files
