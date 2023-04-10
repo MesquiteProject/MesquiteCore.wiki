@@ -35,7 +35,7 @@
 * Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ and docs/, perhaps also images, jars, examples).
 * Make the downloaded bundles for each OS:
 	* MacOSX: Use Disk Utility to create a disk image from the folder (e.g. Mesquite 3) that contains Mesquite_Folder. HOWEVER you also need to sign the dmgs that are made using **codesign --force --sign "Developer ID Application: Username of Developer" pathToDMG**
-	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \\;**   Then use GuiTAR or other program to create .tgz file from Mesquite_Folder
+	* Linux: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \\;**   Then use tar to create .tgz file from Mesquite_Folder, e.g. **tar -czf Mesquite_3.80.tgz Mesquite_Folder**
 	* Windows: cd into Mesquite_Folder, and strip out hidden files using **find . -name ".*" -exec rm -rf {} \\;**   Then zip directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.
 
 ### GitHub
