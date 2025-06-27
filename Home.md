@@ -1,8 +1,6 @@
 ## MesquiteCore Wiki
 
-Details about Mesquite can be found at the [http://www.mesquiteproject.org](http://www.mesquiteproject.org)
-
-[New features and bug fixes](https://github.com/MesquiteProject/MesquiteCore/wiki/New-features-and-bug-fixes-in-the-development-version)
+Details about Mesquite can be found at the [https://www.mesquiteproject.org](https://www.mesquiteproject.org)
 
 [Mesquite Release Protocol](https://github.com/MesquiteProject/MesquiteCore/wiki/Mesquite-Release-Protocol)
 
