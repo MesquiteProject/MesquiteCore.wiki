@@ -21,11 +21,14 @@
 ## GitHub
 * push final changes, including new updates.xml and notices.xml, to GitHub
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \\\;**
-* .zip cleaned directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.  (If you use YemuZip, ask to save the zip file with the "PC" option.)
+* .zip cleaned directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.  (If you use YemuZip, ask to save the zip file with the "PC" option.).  Name the files like this:
+> * zephyr.v4.01.zip
+> * chromaseq.v1.71.zip
+> * cartographer.v1.71.zip
 * also tar produce .tgz file, e.g.:
-> * COPYFILE_DISABLE=1 tar -czf zephyr.3.30.tgz zephyr
-> * COPYFILE_DISABLE=1 tar -czf chromaseq.1.60.tgz chromaseq
-> * COPYFILE_DISABLE=1 tar -czf cartographer.1.60.tgz cartographer
+> * COPYFILE_DISABLE=1 tar -czf zephyr.v4.01.tgz zephyr
+> * COPYFILE_DISABLE=1 tar -czf chromaseq.v1.71.tgz chromaseq
+> * COPYFILE_DISABLE=1 tar -czf cartographer.v1.71.tgz cartographer
 * if the development fork is not the master, then go to the main repository and create a pull request (it should have the master as the base fork)
 * do formal release.  Use the form "v3.01" for the tag (and make sure this matches the tag embedded in the download URL in the installing and updating XML files). 
 
