@@ -47,6 +47,7 @@
 * Users get notified via notices.xml
 * Post on Bluesky that there's a new version
 * Post on MesquiteProject Facebook page
+* Post on MesquiteProject Google Group
 
 ### Server files
 * Redirects on mesquiteproject.org are:
