@@ -30,7 +30,9 @@
 > * COPYFILE_DISABLE=1 tar -czf chromaseq.v1.71.tgz chromaseq
 > * COPYFILE_DISABLE=1 tar -czf cartographer.v1.71.tgz cartographer
 * if the development fork is not the master, then go to the main repository and create a pull request (it should have the master as the base fork)
-* do formal release.  Use the form "v3.01" for the tag (and make sure this matches the tag embedded in the download URL in the installing and updating XML files). 
+* do formal release.  
+** Use the form "v3.01" for the tag (and make sure this matches the tag embedded in the download URL in the installing and updating XML files). 
+** for Release title use a form like "Zephyr version 4.02"
 
 ## Server Files
 * update notices.xml and install.xml if they are housed on a server other than GitHub
