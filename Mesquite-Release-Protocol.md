@@ -20,6 +20,7 @@
 * make sure changes are pushed to development branch on GitHub
 
 ### Code & Workspace
+* search for RELEASEPROTOCOL in source for places that need checking/setting. Most are mentioned below:
 * set build numbers and version numbers in MesquiteModule.java
 * set release dates, version, version numbers, prerelease in Mesquite.java
 * set release year in copyright string in AboutPanel and logInitString of Mesquite.java (search for previous year released)
