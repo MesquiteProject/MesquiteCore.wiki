@@ -36,7 +36,7 @@
 * Once each package is ready, make sure latest docs folder is in the corresponding package folder (e.g., zephyr/docs from Workspace moved into to-be-released Mesquite_Folder/mesquite/zephyr/)
 
 ### Make release bundles for macOS, Windows, Linux
-* Make sure jars folder is complete
+* Make sure jars and apps folders are complete
 * Move latest docs folder into Mesquite_Folder. Delete noticesAndUpdates therein.
 * Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ and docs/, perhaps also images, jars, examples).
 * Make the downloaded bundles for each OS:
