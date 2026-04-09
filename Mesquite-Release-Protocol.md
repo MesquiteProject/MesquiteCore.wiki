@@ -32,7 +32,8 @@
 
 ### Preparing Zephyr/Chromaseq/Cartographer packages for release
 * Follow protocols on [Mesquite Package Release Protocol](https://github.com/MesquiteProject/MesquiteCore/wiki/Mesquite-Package-Release-Protocol) page
-* Once each package is ready, make sure latest docs folder is in the correponding package folder (e.g., zephyr/docs from Workspace moved into to-be-released Mesquite_Folder/mesquite/zephyr/)
+* Move the package folder into to-be-released Mesquite_Folder/mesquite/
+* Once each package is ready, make sure latest docs folder is in the corresponding package folder (e.g., zephyr/docs from Workspace moved into to-be-released Mesquite_Folder/mesquite/zephyr/)
 
 ### Make release bundles for macOS, Windows, Linux
 * Make sure jars folder is complete
