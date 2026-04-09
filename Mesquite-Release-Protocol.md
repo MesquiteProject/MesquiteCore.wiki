@@ -30,7 +30,11 @@
 * save copy of the Eclipse workspace (important to help test behaviour of whole builds/workspaces)
 * store server logs and zero them on server to start fresh
 
-### Package release bundles for macOS, Windows, Linux
+### Preparing Zephyr/Chromaseq/Cartographer packages for release
+* Follow protocols on [Mesquite Package Release Protocol](https://github.com/MesquiteProject/MesquiteCore/wiki/Mesquite-Package-Release-Protocol)page
+* Once each package is ready, make sure latest docs folder is in the correponding package folder (e.g., zephyr/docs from Workspace moved into to-be-released Mesquite_Folder/mesquite/zephyr/)
+
+### Make release bundles for macOS, Windows, Linux
 * Make sure jars folder is complete
 * Move latest docs folder into Mesquite_Folder. Delete noticesAndUpdates therein.
 * Use the OS-specific base Mesquite_Folders by copying the universal base three times, for OS X, Linux and Windows (at least mesquite/ and docs/, perhaps also images, jars, examples).
