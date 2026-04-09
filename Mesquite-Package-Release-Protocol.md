@@ -21,10 +21,10 @@
 ## GitHub
 * push final changes, including new updates.xml and notices.xml, to GitHub
 * copy package directory and remove .DS_Store files using **find . -name ".*" -exec rm -rf {} \\\;**
-* .zip cleaned directory using NOT the standard MacOS X Compress File feature, but instead something like YemuZip that removes the extraneous files etc. made by the Mac.  (If you use YemuZip, ask to save the zip file with the "PC" option.).  Name the files like this:
-> * zephyr.v4.01.zip
-> * chromaseq.v1.71.zip
-> * cartographer.v1.71.zip
+* .zip cleaned directory using commands like this:
+> * zip -r zephyr.v4.03.zip zephyr -x "*.DS_Store" -x "__MACOSX"
+> * zip -r chromaseq.v1.80.zip chromseq -x "*.DS_Store" -x "__MACOSX"
+> * zip -r cartographer.v1.80.zip cartographer -x "*.DS_Store" -x "__MACOSX"
 * also tar produce .tgz file, e.g.:
 > * COPYFILE_DISABLE=1 tar -czf zephyr.v4.01.tgz zephyr
 > * COPYFILE_DISABLE=1 tar -czf chromaseq.v1.71.tgz chromaseq
